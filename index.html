@@ -1,0 +1,66 @@
+<section class="admin">
+  <h2>ADMIN CONTROL</h2>
+  <p>RED HOOD Administration</p>
+
+  <div id="login">
+    <input id="email" placeholder="Admin email">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="adminLogin()">LOGIN</button>
+  </div>
+
+  <div id="console" hidden>
+    <input id="command" placeholder="/event cím | leírás">
+    <button onclick="runCommand()">EXECUTE</button>
+    <p id="response">Waiting for command...</p>
+    <button onclick="adminLogout()">LOGOUT</button>
+  </div>
+</section>
+</main>
+ 
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>RED HOOD — News</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">RED <span>HOOD</span></div>
+  <div class="live"><span></span> LIVE NEWS</div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">OFFICIAL ANNOUNCEMENTS</div>
+  <h1>RED <span>HOOD.</span></h1>
+  <p>Your city. Your rules.</p>
+  <div class="refresh">NEXT REFRESH: <b id="timer">60</b>s</div>
+</section>
+
+<main>
+  <div class="heading">
+    <div>
+      <small>WHAT'S HAPPENING?</small>
+      <h2>LATEST NEWS</h2>
+    </div>
+    <div id="status">CONNECTING...</div>
+  </div>
+
+  <div id="news" class="news">
+    <p class="empty">Loading RED HOOD news...</p>
+  </div>
+</main>
+
+<footer>
+  <b>RED HOOD</b>
+  <span>YOUR CITY. YOUR RULES.</span>
+  <span>© 2026 RED HOOD</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
