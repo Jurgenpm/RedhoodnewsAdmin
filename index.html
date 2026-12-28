@@ -1,22 +1,3 @@
-<section class="admin">
-  <h2>ADMIN CONTROL</h2>
-  <p>RED HOOD Administration</p>
-
-  <div id="login">
-    <input id="email" placeholder="Admin email">
-    <input id="password" type="password" placeholder="Password">
-    <button onclick="adminLogin()">LOGIN</button>
-  </div>
-
-  <div id="console" hidden>
-    <input id="command" placeholder="/event cím | leírás">
-    <button onclick="runCommand()">EXECUTE</button>
-    <p id="response">Waiting for command...</p>
-    <button onclick="adminLogout()">LOGOUT</button>
-  </div>
-</section>
-</main>
- 
 <!DOCTYPE html>
 <html lang="hu">
 <head>
@@ -53,6 +34,24 @@
   <div id="news" class="news">
     <p class="empty">Loading RED HOOD news...</p>
   </div>
+  
+<section class="admin">
+  <h2>ADMIN CONTROL</h2>
+  <p>RED HOOD Administration</p>
+
+  <div id="login">
+    <input id="email" placeholder="Admin email">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="adminLogin()">LOGIN</button>
+  </div>
+
+  <div id="console" hidden>
+    <input id="command" placeholder="/event cím | leírás">
+    <button onclick="runCommand()">EXECUTE</button>
+    <p id="response">Waiting for command...</p>
+    <button onclick="adminLogout()">LOGOUT</button>
+  </div>
+</section>
 </main>
 
 <footer>
